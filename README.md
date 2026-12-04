@@ -25,7 +25,6 @@ Iâ€™m a computer science student at the University of Minnesota Twin Cities. Iâ€
 ![OpenXR](https://img.shields.io/badge/OpenXR-166C7D?style=flat-square&logoColor=white)
 ![WebXR](https://img.shields.io/badge/WebXR-674793?style=flat-square&logoColor=white)
 ![Meta Quest 3](https://img.shields.io/badge/Meta%20Quest%203-0866FF?style=flat-square&logoColor=white&logo=meta)
-![SDFs](https://img.shields.io/badge/SDFs-3C5682?style=flat-square&logoColor=white)
 
 ### Machine Learning & Data
 
